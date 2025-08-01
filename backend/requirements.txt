@@ -1,0 +1,21 @@
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+
+# Database
+SQLAlchemy
+pymysql
+python-dotenv
+
+# Auth (JWT)
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Machine Learning & Image Processing
+tensorflow  
+numpy
+opencv-python
+Pillow
+
+# MQTT Client
+paho-mqtt
