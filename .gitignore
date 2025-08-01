@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+
+# Environment
+*.env
+
+# Model besar
+backend/app/ml/*.tflite
+backend/app/ml/*.h5
