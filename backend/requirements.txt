@@ -1,6 +1,8 @@
 # FastAPI & Server
 fastapi
 uvicorn[standard]
+pydantic[email]
+python-multipart
 
 # Database
 SQLAlchemy
@@ -16,6 +18,3 @@ tensorflow
 numpy
 opencv-python
 Pillow
-
-# MQTT Client
-paho-mqtt
