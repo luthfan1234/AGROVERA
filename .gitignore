@@ -100,6 +100,12 @@ ENV/
 env.bak/
 venv.bak/
 
+# Python Virtual Environments
+backend/venv/
+backend/env/
+backend/.venv/
+frontend/node_modules/
+
 # Spyder project settings
 .spyderproject
 .spyproject
